@@ -2896,6 +2896,78 @@ section{padding-top:120px !important;padding-bottom:120px !important;}
 }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"MusicEvent","name":"The Road to EverWest Reggae Fest","startDate":"2027-01-02T19:00:00-08:00","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"The Commonwealth Pub","address":{"@type":"PostalAddress","streetAddress":"30 SW Century Dr #100","addressLocality":"Bend","addressRegion":"OR","addressCountry":"US"}},"image":["https://www.everwestreggaefest.com/og-road.jpg"],"description":"A free night of live reggae with Dubb Central, RollWest and Strive Roots at The Commonwealth Pub in Bend, Oregon. The official kickoff to EverWest Reggae Fest.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://www.facebook.com/share/1JXKrM7stN/"},"performer":[{"@type":"MusicGroup","name":"Dubb Central"},{"@type":"MusicGroup","name":"RollWest"},{"@type":"MusicGroup","name":"Strive Roots"}],"organizer":{"@type":"Organization","name":"CadyFox Agency","url":"https://www.cadyfoxagency.com"}}</script>
+<style>
+/* Service spotlights + FAQ (SEO additions, Dec 2026) */
+.svc-spot{max-width:1200px;margin:0 auto 56px;display:flex;flex-wrap:wrap;justify-content:center;gap:24px;}
+.svc-spot-card{flex:0 1 calc((100% - 48px) / 3);box-sizing:border-box;padding:32px 28px;background:rgba(255,255,255,.015);border:1px solid var(--border);}
+.svc-spot-card h3{font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-weight:600;line-height:1.25;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid var(--border);color:var(--white);}
+.svc-spot-card p{font-size:.88rem;color:var(--muted);line-height:1.8;}
+#faq{background:var(--black);scroll-margin-top:80px;}
+.faq-wrap{max-width:900px;margin:0 auto;}
+.faq-list{margin-top:8px;}
+.faq-item{padding:26px 0;border-bottom:1px solid var(--border);}
+.faq-item:first-child{border-top:1px solid var(--border);}
+.faq-item h3{font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-weight:600;line-height:1.3;margin-bottom:10px;color:var(--white);}
+.faq-item p{font-size:.92rem;color:var(--muted);line-height:1.8;}
+@media (max-width:1100px){.svc-spot-card{flex-basis:calc((100% - 24px) / 2);}}
+@media (max-width:768px){.svc-spot{gap:16px;margin-bottom:40px;}.svc-spot-card{flex-basis:100%;}.svc-spot-card{padding:26px 20px;}.faq-item h3{font-size:1.2rem;}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does CadyFox Agency do in Bend, Oregon?", "acceptedAnswer": {"@type": "Answer", "text": "CadyFox Agency is a Bend, Oregon creative agency and event production company. We produce music festivals and live events, design logos, brands, merch and websites, and manage and book bands. Founder Cady brings more than 22 years in live events, festival production and brand marketing."}}, {"@type": "Question", "name": "Do you design custom logos, branding, and websites for small businesses and bands?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We design custom logos, full brand identities, flyers, posters and social graphics, plus websites and electronic press kits (EPKs) for small businesses, bands and festivals."}}, {"@type": "Question", "name": "Can CadyFox Agency design and produce custom merchandise lines?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We design full merch lines and handle production, including apparel, hats, glassware and accessories. We source the vendors, manage orders and inventory, and take the line from concept to finished product."}}, {"@type": "Question", "name": "Do you produce music festivals and book live bands in Oregon and the Pacific Northwest?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We produce music festivals, concerts and community events, including EverWest Reggae Fest in Bend, and we manage and book live bands for venues, festivals and private events across Oregon and the Pacific Northwest."}}, {"@type": "Question", "name": "Does CadyFox Agency work with clients outside of Bend, Oregon?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We work across Central Oregon and the Pacific Northwest, in Central Florida, and remotely with clients nationwide. Design, websites, merch and marketing can all be handled remotely."}}]}</script>
+<style>
+/* Services dropdown in the top menu (Dec 2026) */
+.nav-dd{position:relative;}
+.nav-links a.nav-dd-toggle{white-space:nowrap;}
+.nav-dd-caret{display:inline-block;font-size:.6em;margin-left:5px;transform:translateY(-1px);transition:transform .25s;}
+.nav-dd:hover .nav-dd-caret,.nav-dd:focus-within .nav-dd-caret,.nav-dd.open .nav-dd-caret{transform:translateY(-1px) rotate(180deg);}
+.nav-dd-menu{list-style:none;position:absolute;top:100%;left:50%;transform:translate(-50%,8px);margin:0;padding:12px 0;min-width:280px;background:#0a080d;border:1px solid var(--border);box-shadow:0 18px 48px rgba(0,0,0,.65),0 0 24px rgba(232,23,122,.08);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s;z-index:300;text-align:left;}
+.nav-dd-menu::before{content:'';position:absolute;left:0;right:0;top:-18px;height:18px;}
+.nav-dd:hover .nav-dd-menu,.nav-dd:focus-within .nav-dd-menu,.nav-dd.open .nav-dd-menu{opacity:1;visibility:visible;transform:translate(-50%,14px);}
+.nav-links .nav-dd-menu li{list-style:none;}
+.nav-links .nav-dd-menu a{display:block;padding:10px 24px;font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);white-space:nowrap;transition:color .2s,background .2s;}
+.nav-links .nav-dd-menu a:hover,.nav-links .nav-dd-menu a:focus{color:var(--pink);background:rgba(232,23,122,.06);}
+.nav-links .nav-dd-menu .nav-dd-all{margin-top:6px;padding-top:6px;border-top:1px solid var(--border);}
+.nav-links .nav-dd-menu .nav-dd-all a{color:var(--pink-soft);}
+.svc-spot-card{scroll-margin-top:130px;}
+@media (max-width:768px){
+  nav .nav-links li.nav-dd{position:static !important;}
+  nav .nav-links .nav-dd-menu{background:#0a080d !important;left:0 !important;right:0 !important;top:100% !important;min-width:0 !important;width:auto !important;transform:translateY(4px) !important;padding:8px 0 !important;display:block !important;}
+  nav .nav-links .nav-dd.open .nav-dd-menu{transform:translateY(8px) !important;}
+  nav .nav-links .nav-dd:hover .nav-dd-menu,nav .nav-links .nav-dd:focus-within .nav-dd-menu{opacity:0;visibility:hidden;}
+  nav .nav-links .nav-dd.open .nav-dd-menu{opacity:1 !important;visibility:visible !important;}
+  nav .nav-links .nav-dd-menu li{flex:none !important;text-align:center !important;}
+  nav .nav-links a.nav-dd-toggle{white-space:nowrap !important;}
+  nav .nav-links .nav-dd-menu a{font-size:.72rem !important;letter-spacing:.12em !important;padding:12px 16px !important;color:rgba(255,255,255,.9) !important;white-space:normal !important;}
+  nav .nav-links .nav-dd-menu .nav-dd-all a{color:var(--pink-soft) !important;}
+  .svc-spot-card{scroll-margin-top:240px;}
+}
+</style>
+<script>
+(function(){
+  function ready(fn){ if(document.readyState!=='loading') fn(); else document.addEventListener('DOMContentLoaded',fn); }
+  ready(function(){
+    var dd=document.querySelector('.nav-dd'); if(!dd) return;
+    var toggle=dd.querySelector('.nav-dd-toggle');
+    var touchLike=function(){ return window.matchMedia('(hover: none)').matches || window.innerWidth<=768; };
+    function setOpen(v){ dd.classList.toggle('open',v); toggle.setAttribute('aria-expanded',v?'true':'false'); }
+    toggle.addEventListener('click',function(e){
+      if(touchLike()){ e.preventDefault(); setOpen(!dd.classList.contains('open')); }
+    });
+    var moved=false;
+    ['wheel','touchstart','keydown'].forEach(function(ev){ window.addEventListener(ev,function(){ moved=true; },{passive:true}); });
+    function goTo(id){
+      var t=document.getElementById(id); if(!t) return;
+      function y(){ var nav=document.querySelector('nav'); var off=(nav?nav.getBoundingClientRect().height:80)+16; return Math.max(0,Math.round(t.getBoundingClientRect().top+window.pageYOffset-off)); }
+      moved=false; window.scrollTo({top:y(),behavior:'smooth'});
+      var n=0, iv=setInterval(function(){ n++; if(moved||n>16){ clearInterval(iv); return; } if(n<3) return; var y2=y(); if(Math.abs(window.pageYOffset-y2)>6) window.scrollTo({top:y2,behavior:'smooth'}); },300);
+    }
+    dd.querySelectorAll('.nav-dd-menu a').forEach(function(a){
+      a.addEventListener('click',function(e){ e.preventDefault(); setOpen(false); goTo(a.getAttribute('href').slice(1)); });
+    });
+    document.addEventListener('click',function(e){ if(!dd.contains(e.target)) setOpen(false); });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape') setOpen(false); });
+  });
+})();
+</script>
 </head>
 <body>
 
@@ -2907,7 +2979,17 @@ section{padding-top:120px !important;padding-bottom:120px !important;}
   <a href="#home" class="nav-logo-link" style="display:flex;align-items:center;text-decoration:none;"><img class="nav-logo-img-mobile" src="images-1/cadyfox-agency.png" alt="CadyFox Agency" style="height:60px;width:auto;display:none;"><img class="nav-logo-img" src="images-1/cfa.png" alt="CFA" style="height:72px;width:72px;display:block;object-fit:contain;"></a>
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
-    <li><a href="#services">Services</a></li>
+    <li class="nav-dd">
+      <a href="#services" class="nav-dd-toggle" aria-haspopup="true" aria-expanded="false">Services <span class="nav-dd-caret" aria-hidden="true">&#9662;</span></a>
+      <ul class="nav-dd-menu" aria-label="Services">
+        <li><a href="#svc-events">Event &amp; Festival Production</a></li>
+        <li><a href="#svc-design">Custom Logos &amp; Graphic Design</a></li>
+        <li><a href="#svc-merch">Custom Merch &amp; Apparel</a></li>
+        <li><a href="#svc-web">Websites &amp; EPKs</a></li>
+        <li><a href="#svc-booking">Artist Management &amp; Booking</a></li>
+        <li class="nav-dd-all"><a href="#services">See All Services</a></li>
+      </ul>
+    </li>
     <li><a href="#work" data-sec="work">Work</a></li><li><a href="#reviews">Reviews</a></li>
     <li><a href="#inquire">Inquire</a></li>
   </ul>
@@ -3326,6 +3408,15 @@ section{padding-top:120px !important;padding-bottom:120px !important;}
   <div class="reveal">
     <p class="stag" style="text-align:center;">The Menagerie</p>
     <h2 class="sh2" style="text-align:center;">You name it.<br><strong>We'll handle it.</strong></h2>
+  </div>
+
+  <!-- SERVICE SPOTLIGHTS (visible, crawlable) -->
+  <div class="svc-spot">
+    <article class="svc-spot-card" id="svc-events"><h3>Music Festival &amp; Live Event Production in Bend, Oregon and the Pacific Northwest</h3><p>CadyFox Agency produces music festivals, concerts, community events and brand activations from Bend across the Pacific Northwest. We handle talent booking, vendors, stages, run of show and day-of coordination, from the first idea to the last load-out. Now producing: EverWest Reggae Fest in Bend.</p></article>
+    <article class="svc-spot-card" id="svc-design"><h3>Brand Identity, Logo Design &amp; Graphic Design in Bend, OR</h3><p>Custom logos, full brand identities and graphic design for small businesses, bands and events. Event flyers and posters, social media graphics, signage and print-ready files, all built to look like one brand.</p></article>
+    <article class="svc-spot-card" id="svc-merch"><h3>Custom Merchandise Design &amp; Branded Apparel</h3><p>Custom merch design and production for bands, breweries, venues and small businesses across Oregon. We design the line, source the vendors, manage orders and launch it: hoodies, hats, shirts, glassware and more.</p></article>
+    <article class="svc-spot-card" id="svc-web"><h3>Website Design &amp; Electronic Press Kits (EPKs) for Bands</h3><p>Websites for small businesses, bands and festivals, plus electronic press kits that give talent buyers and press everything in one place. Built to load fast, look sharp on phones and be found on Google.</p></article>
+    <article class="svc-spot-card" id="svc-booking"><h3>Artist Management &amp; Live Music Booking in Oregon</h3><p>Band management and live music booking across Oregon and the Pacific Northwest, with experience working alongside WME, CAA and Wasserman. We match bands with venues, handle offers and riders, and book live music for venues, festivals and private events in Bend.</p></article>
   </div>
   <p class="tab-hint reveal"><span class="arrow left">↓</span>Click a tab below to see our services<span class="arrow">↓</span></p>
   <div class="tab-nav reveal">
@@ -3753,6 +3844,23 @@ section{padding-top:120px !important;padding-bottom:120px !important;}
 
 <!-- REVIEWS -->
 <!-- INQUIRE -->
+<!-- FAQ -->
+<section id="faq" aria-label="Frequently asked questions">
+  <div class="faq-wrap">
+    <div class="reveal">
+      <p class="stag" style="text-align:center;">Questions</p>
+      <h2 class="sh2" style="text-align:center;">Frequently asked <strong>questions.</strong></h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item"><h3>What does CadyFox Agency do in Bend, Oregon?</h3><p>CadyFox Agency is a Bend, Oregon creative agency and event production company. We produce music festivals and live events, design logos, brands, merch and websites, and manage and book bands. Founder Cady brings more than 22 years in live events, festival production and brand marketing.</p></div>
+      <div class="faq-item"><h3>Do you design custom logos, branding, and websites for small businesses and bands?</h3><p>Yes. We design custom logos, full brand identities, flyers, posters and social graphics, plus websites and electronic press kits (EPKs) for small businesses, bands and festivals.</p></div>
+      <div class="faq-item"><h3>Can CadyFox Agency design and produce custom merchandise lines?</h3><p>Yes. We design full merch lines and handle production, including apparel, hats, glassware and accessories. We source the vendors, manage orders and inventory, and take the line from concept to finished product.</p></div>
+      <div class="faq-item"><h3>Do you produce music festivals and book live bands in Oregon and the Pacific Northwest?</h3><p>Yes. We produce music festivals, concerts and community events, including EverWest Reggae Fest in Bend, and we manage and book live bands for venues, festivals and private events across Oregon and the Pacific Northwest.</p></div>
+      <div class="faq-item"><h3>Does CadyFox Agency work with clients outside of Bend, Oregon?</h3><p>Yes. We work across Central Oregon and the Pacific Northwest, in Central Florida, and remotely with clients nationwide. Design, websites, merch and marketing can all be handled remotely.</p></div>
+    </div>
+  </div>
+</section>
+
 <section id="inquire">
   <div class="inq-wrap">
     <div class="reveal">
