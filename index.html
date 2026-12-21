@@ -2681,7 +2681,7 @@ section{padding-top:120px !important;padding-bottom:120px !important;}
       "description": "Bend, Oregon event producer and creative studio. Music festival production, artist booking, band websites and EPKs, branding, design and marketing.",
       "slogan": "Design. Create. Elevate.",
       "url": "https://www.cadyfoxagency.com",
-      "logo": "https://www.cadyfoxagency.com/og-image.jpg",
+      "logo": "https://www.cadyfoxagency.com/images-2/cadyfox-agency-icon-192.png",
       "image": "https://www.cadyfoxagency.com/og-image.jpg",
       "telephone": "+1-541-241-6746",
       "email": "cadyfoxagency@gmail.com",
@@ -2829,6 +2829,7 @@ section{padding-top:120px !important;padding-bottom:120px !important;}
         "name": "The Commonwealth Pub",
         "address": {
           "@type": "PostalAddress",
+          "streetAddress": "30 SW Century Dr #100",
           "addressLocality": "Bend",
           "addressRegion": "OR",
           "addressCountry": "US"
@@ -2849,8 +2850,13 @@ section{padding-top:120px !important;padding-bottom:120px !important;}
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD",
+        "url": "https://www.cadyfoxagency.com/",
         "availability": "https://schema.org/InStock"
       },
+      "image": [
+        "https://www.cadyfoxagency.com/images-1/wake-and-bake-road-to-reggae-rise-up-oregon-official-festival-poster.jpg",
+        "https://www.cadyfoxagency.com/images-1/wake-and-bake-reggae-festival-crowd-dancing-at-the-commonwealth-pub.jpg"
+      ],
       "isAccessibleForFree": true
     },
     {
@@ -3980,25 +3986,25 @@ section{padding-top:120px !important;padding-bottom:120px !important;}
 
       <div class="f-row">
         <div class="fg">
-          <label>First Name</label>
-          <input type="text" name="first_name" placeholder="Your first name" required data-fs-field>
+          <label for="cf-first">First Name</label>
+          <input type="text" name="first_name" id="cf-first" placeholder="Your first name" required data-fs-field>
         </div>
         <div class="fg">
-          <label>Last Name</label>
-          <input type="text" name="last_name" placeholder="Your last name" data-fs-field>
+          <label for="cf-last">Last Name</label>
+          <input type="text" name="last_name" id="cf-last" placeholder="Your last name" data-fs-field>
         </div>
       </div>
       <div class="fg">
-        <label>Email</label>
-        <input type="email" name="email" placeholder="you@email.com" required data-fs-field>
+        <label for="cf-email">Email</label>
+        <input type="email" name="email" id="cf-email" placeholder="you@email.com" required data-fs-field>
         <span data-fs-error="email" style="font-size:.72rem;color:var(--pink);margin-top:4px;display:block;"></span>
       </div>
       <div class="fg">
-        <label>Phone (optional)</label>
-        <input type="tel" name="phone" placeholder="Your number" data-fs-field>
+        <label for="cf-phone">Phone (optional)</label>
+        <input type="tel" name="phone" id="cf-phone" placeholder="Your number" data-fs-field>
       </div>
       <div class="fg">
-        <label>What Are You Looking For?</label>
+        <label for="inq-service">What Are You Looking For?</label>
         <select id="inq-service" name="service" data-fs-field>
           <option value="">Select a service area</option>
           <option>Branding + Design</option>
@@ -4013,8 +4019,8 @@ section{padding-top:120px !important;padding-bottom:120px !important;}
         </select>
       </div>
       <div class="fg">
-        <label>Tell Us About Your Project</label>
-        <textarea name="message" placeholder="Share the vision, the vibe, where you're at, and the timeline: or just the chaos. We'll sort it out together." required data-fs-field></textarea>
+        <label for="cf-message">Tell Us About Your Project</label>
+        <textarea name="message" id="cf-message" placeholder="Share the vision, the vibe, where you're at, and the timeline: or just the chaos. We'll sort it out together." required data-fs-field></textarea>
         <span data-fs-error="message" style="font-size:.72rem;color:var(--pink);margin-top:4px;display:block;"></span>
       </div>
       <input type="text" name="_gotcha" style="display:none">
