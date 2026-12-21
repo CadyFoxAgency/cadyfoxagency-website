@@ -3969,7 +3969,7 @@ section{padding-top:120px !important;padding-bottom:120px !important;}
         <a href="https://g.page/r/CU32FMaC1mN9EBM/review" target="_blank" rel="noopener" class="soc" title="Google Reviews"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M21.35 11.1H12v3.81h5.36c-.5 2.45-2.61 3.86-5.36 3.86-3.27 0-5.92-2.65-5.92-5.92s2.65-5.92 5.92-5.92c1.41 0 2.69.5 3.69 1.32l2.86-2.86C16.84 3.84 14.55 3 12 3 7.03 3 3 7.03 3 12s4.03 9 9 9c5.2 0 8.62-3.65 8.62-8.79 0-.5-.05-.95-.27-1.11z"/></svg> </a>
       </div>
     </div>
-    <form class="inq-form reveal d2" id="cadyfox-contact" action="https://formspree.io/f/mdabonbn" method="POST">
+    <form class="inq-form reveal d2" id="cadyfox-contact" action="https://www.everwestreggaefest.com/api/submit" method="POST">
 
       <!-- Success message -->
       <div data-fs-success style="display:none;padding:18px;background:rgba(29,158,117,.08);border:1px solid rgba(29,158,117,.3);color:#4ade80;font-size:.85rem;line-height:1.7;margin-bottom:16px;border-radius:2px;">
@@ -4019,6 +4019,7 @@ section{padding-top:120px !important;padding-bottom:120px !important;}
       </div>
       <input type="text" name="_gotcha" style="display:none">
       <input type="hidden" name="_subject" value="New CadyFox Agency Inquiry">
+      <input type="hidden" name="_site" value="cadyfox">
       <button type="submit" class="btn btn-p" data-fs-submit-btn>Send It →</button>
       <p class="f-note">No pressure, no commitments: just a conversation. Response within 24 to 48 hours. For urgent needs, call or text directly.</p>
     </form>
@@ -4332,6 +4333,32 @@ if(cur && curR){
     var a=e.target.closest ? e.target.closest('a[href="#inquire"]') : null;
     if(!a) return;
     e.preventDefault(); go();
+  });
+})();
+</script>
+<script>
+/* Contact form: sends to the form handler on everwestreggaefest.com, which emails cadyfoxagency@gmail.com */
+(function(){
+  var form=document.getElementById('cadyfox-contact'); if(!form) return;
+  var ok=form.querySelector('[data-fs-success]'), err=form.querySelector('div[data-fs-error]'), btn=form.querySelector('[data-fs-submit-btn]');
+  var label=btn?btn.innerHTML:'';
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(form.checkValidity && !form.checkValidity()){ if(form.reportValidity) form.reportValidity(); return; }
+    var data={}; new FormData(form).forEach(function(v,k){ data[k]=v; });
+    if(err){err.style.display='none';err.textContent='';}
+    if(btn){btn.disabled=true;btn.textContent='Sending...';}
+    fetch(form.action,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+      .then(function(r){ return r.json().catch(function(){return {};}).then(function(j){ if(!r.ok||!j.ok) throw new Error('fail'); }); })
+      .then(function(){
+        form.reset();
+        if(ok){ ok.style.display='block'; ok.scrollIntoView({behavior:'smooth',block:'center'}); }
+        if(btn){btn.textContent='Sent';}
+      })
+      .catch(function(){
+        if(err){ err.innerHTML='Sorry, that did not go through. Please email <a href="mailto:cadyfoxagency@gmail.com" style="color:inherit;text-decoration:underline">cadyfoxagency@gmail.com</a> or call or text <strong>541-241-6746</strong>.'; err.style.display='block'; }
+        if(btn){btn.disabled=false;btn.innerHTML=label;}
+      });
   });
 })();
 </script>
