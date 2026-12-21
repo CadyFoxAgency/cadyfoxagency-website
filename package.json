@@ -1,0 +1,12 @@
+{
+  "name": "cadyfoxagency-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CadyFox Agency website",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.16"
+  }
+}
